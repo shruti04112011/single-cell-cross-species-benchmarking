@@ -1,0 +1,7 @@
+species,strategy,mean_retention,median_retention,mean_removal,samples
+human,minimal,100.0,100.0,0.0,4
+human,moderate,99.6425,99.58500000000001,0.3575,4
+human,stringent,89.29249999999999,88.095,10.7075,4
+mouse,minimal,100.0,100.0,0.0,2
+mouse,moderate,93.345,93.345,6.655,2
+mouse,stringent,68.45,68.45,31.549999999999997,2

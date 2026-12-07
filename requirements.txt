@@ -1,0 +1,6 @@
+scanpy[leiden]==1.13.0
+pandas
+numpy
+matplotlib
+jupyter
+ipykernel

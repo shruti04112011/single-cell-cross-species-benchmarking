@@ -1,0 +1,5 @@
+species,method,mean_pairwise_jaccard
+Human,Pearson,0.47648269415834626
+Human,Seurat,0.35145043331627207
+Mouse,Pearson,0.400070003500175
+Mouse,Seurat,0.2734797835084368

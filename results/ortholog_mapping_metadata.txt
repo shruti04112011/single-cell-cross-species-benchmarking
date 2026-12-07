@@ -1,0 +1,25 @@
+
+Human-Mouse Ortholog Mapping
+=================================
+
+Resource: Ensembl BioMart
+Host: http://www.ensembl.org
+Query dataset: hsapiens_gene_ensembl
+Retrieval date (UTC): 2026-11-28T19:20:47.365636+00:00
+
+Human unique HVGs: 5047
+Mouse unique HVGs: 3900
+
+Retrieved orthology records: 25788
+HVG-related relationships: 6576
+
+Human mapped HVGs: 4419
+Mouse mapped HVGs: 3428
+
+Human unmapped HVGs: 628
+Mouse unmapped HVGs: 472
+
+Note:
+Mapping coverage is based on gene symbols in the HVG
+selection file and the current Ensembl BioMart annotation.
+It is not a measure of biological conservation.

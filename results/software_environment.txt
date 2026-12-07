@@ -1,0 +1,16 @@
+SOFTWARE ENVIRONMENT
+========================================
+
+Python: 3.13.17
+Scanpy: 1.13.0
+AnnData: 0.13.4
+Pandas: 3.1.1
+NumPy: 2.5.5
+SciPy: 1.18.1
+Scikit-learn: 1.9.1
+
+Additional package versions:
+See requirements_freeze.txt
+
+Environment:
+Project-specific Python virtual environment (.venv)

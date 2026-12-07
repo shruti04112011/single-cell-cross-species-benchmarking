@@ -1,0 +1,114 @@
+STATISTICAL ROBUSTNESS AND REPRODUCIBILITY REPORT
+=================================================================
+
+SAMPLE-LEVEL PERFORMANCE
+
+    sample species hvg_method    representation      ARI      NMI  silhouette_score
+GSM2230757   human    Pearson    Log-normalized 0.657401 0.848662          0.319864
+GSM2230757   human    Pearson Pearson-residuals 0.743403 0.856112          0.268729
+GSM2230757   human     Seurat    Log-normalized 0.550292 0.828281          0.248180
+GSM2230757   human     Seurat Pearson-residuals 0.594301 0.835471          0.234065
+GSM2230758   human    Pearson    Log-normalized 0.836806 0.882126          0.264051
+GSM2230758   human    Pearson Pearson-residuals 0.675155 0.824493          0.208811
+GSM2230758   human     Seurat    Log-normalized 0.862867 0.889274          0.300872
+GSM2230758   human     Seurat Pearson-residuals 0.839000 0.872452          0.226892
+GSM2230759   human    Pearson    Log-normalized 0.885547 0.892327          0.280952
+GSM2230759   human    Pearson Pearson-residuals 0.964833 0.930671          0.307504
+GSM2230759   human     Seurat    Log-normalized 0.966205 0.932946          0.369346
+GSM2230759   human     Seurat Pearson-residuals 0.963870 0.932650          0.301913
+GSM2230760   human    Pearson    Log-normalized 0.926531 0.915644          0.345759
+GSM2230760   human    Pearson Pearson-residuals 0.920869 0.911924          0.286637
+GSM2230760   human     Seurat    Log-normalized 0.919984 0.912069          0.386975
+GSM2230760   human     Seurat Pearson-residuals 0.649756 0.826023          0.193568
+GSM2230761   mouse    Pearson    Log-normalized 0.642897 0.788211          0.180994
+GSM2230761   mouse    Pearson Pearson-residuals 0.651657 0.794044          0.292292
+GSM2230761   mouse     Seurat    Log-normalized 0.781031 0.842912          0.149174
+GSM2230761   mouse     Seurat Pearson-residuals 0.770527 0.839705          0.217692
+GSM2230762   mouse    Pearson    Log-normalized 0.554760 0.781115          0.240535
+GSM2230762   mouse    Pearson Pearson-residuals 0.395819 0.652219          0.152879
+GSM2230762   mouse     Seurat    Log-normalized 0.626997 0.778674          0.176577
+GSM2230762   mouse     Seurat Pearson-residuals 0.494200 0.721552          0.091081
+
+SPECIES-LEVEL VARIABILITY
+
+species hvg_method    representation  mean_ARI  std_ARI  median_ARI  min_ARI  max_ARI  mean_NMI  std_NMI  mean_silhouette  std_silhouette  sample_count
+  human    Pearson    Log-normalized  0.826571 0.118594    0.861176 0.657401 0.926531  0.884690 0.027815         0.302657        0.037038             4
+  human    Pearson Pearson-residuals  0.826065 0.138866    0.832136 0.675155 0.964833  0.880800 0.049111         0.267920        0.042473             4
+  human     Seurat    Log-normalized  0.824837 0.187847    0.891426 0.550292 0.966205  0.890643 0.045238         0.326343        0.063989             4
+  human     Seurat Pearson-residuals  0.761732 0.170687    0.744378 0.594301 0.963870  0.866649 0.048347         0.239110        0.045435             4
+  mouse    Pearson    Log-normalized  0.598828 0.062322    0.598828 0.554760 0.642897  0.784663 0.005017         0.210764        0.042101             2
+  mouse    Pearson Pearson-residuals  0.523738 0.180905    0.523738 0.395819 0.651657  0.723131 0.100286         0.222585        0.098580             2
+  mouse     Seurat    Log-normalized  0.704014 0.108919    0.704014 0.626997 0.781031  0.810793 0.045423         0.162875        0.019377             2
+  mouse     Seurat Pearson-residuals  0.632363 0.195393    0.632363 0.494200 0.770527  0.780628 0.083547         0.154386        0.089527             2
+
+LEAVE-ONE-SAMPLE-OUT ANALYSIS
+
+species hvg_method    representation excluded_sample  remaining_samples  full_mean_ARI  loo_mean_ARI  ARI_change
+  human     Seurat    Log-normalized      GSM2230757                  3       0.824837      0.916352    0.091515
+  human     Seurat    Log-normalized      GSM2230758                  3       0.824837      0.812160   -0.012677
+  human     Seurat    Log-normalized      GSM2230759                  3       0.824837      0.777714   -0.047123
+  human     Seurat    Log-normalized      GSM2230760                  3       0.824837      0.793121   -0.031716
+  human    Pearson    Log-normalized      GSM2230757                  3       0.826571      0.882961    0.056390
+  human    Pearson    Log-normalized      GSM2230758                  3       0.826571      0.823160   -0.003411
+  human    Pearson    Log-normalized      GSM2230759                  3       0.826571      0.806913   -0.019659
+  human    Pearson    Log-normalized      GSM2230760                  3       0.826571      0.793251   -0.033320
+  human     Seurat Pearson-residuals      GSM2230757                  3       0.761732      0.817542    0.055810
+  human     Seurat Pearson-residuals      GSM2230758                  3       0.761732      0.735975   -0.025756
+  human     Seurat Pearson-residuals      GSM2230759                  3       0.761732      0.694352   -0.067380
+  human     Seurat Pearson-residuals      GSM2230760                  3       0.761732      0.799057    0.037325
+  human    Pearson Pearson-residuals      GSM2230757                  3       0.826065      0.853619    0.027554
+  human    Pearson Pearson-residuals      GSM2230758                  3       0.826065      0.876369    0.050303
+  human    Pearson Pearson-residuals      GSM2230759                  3       0.826065      0.779809   -0.046256
+  human    Pearson Pearson-residuals      GSM2230760                  3       0.826065      0.794464   -0.031601
+  mouse     Seurat    Log-normalized      GSM2230761                  1       0.704014      0.626997   -0.077017
+  mouse     Seurat    Log-normalized      GSM2230762                  1       0.704014      0.781031    0.077017
+  mouse    Pearson    Log-normalized      GSM2230761                  1       0.598828      0.554760   -0.044069
+  mouse    Pearson    Log-normalized      GSM2230762                  1       0.598828      0.642897    0.044069
+  mouse     Seurat Pearson-residuals      GSM2230761                  1       0.632363      0.494200   -0.138163
+  mouse     Seurat Pearson-residuals      GSM2230762                  1       0.632363      0.770527    0.138163
+  mouse    Pearson Pearson-residuals      GSM2230761                  1       0.523738      0.395819   -0.127919
+  mouse    Pearson Pearson-residuals      GSM2230762                  1       0.523738      0.651657    0.127919
+
+RANKING STABILITY
+
+species excluded_sample hvg_method    representation  rank  mean_ARI
+  human      GSM2230757     Seurat    Log-normalized     1  0.916352
+  human      GSM2230757    Pearson    Log-normalized     2  0.882961
+  human      GSM2230757    Pearson Pearson-residuals     3  0.853619
+  human      GSM2230757     Seurat Pearson-residuals     4  0.817542
+  human      GSM2230758    Pearson Pearson-residuals     1  0.876369
+  human      GSM2230758    Pearson    Log-normalized     2  0.823160
+  human      GSM2230758     Seurat    Log-normalized     3  0.812160
+  human      GSM2230758     Seurat Pearson-residuals     4  0.735975
+  human      GSM2230759    Pearson    Log-normalized     1  0.806913
+  human      GSM2230759    Pearson Pearson-residuals     2  0.779809
+  human      GSM2230759     Seurat    Log-normalized     3  0.777714
+  human      GSM2230759     Seurat Pearson-residuals     4  0.694352
+  human      GSM2230760     Seurat Pearson-residuals     1  0.799057
+  human      GSM2230760    Pearson Pearson-residuals     2  0.794464
+  human      GSM2230760    Pearson    Log-normalized     3  0.793251
+  human      GSM2230760     Seurat    Log-normalized     4  0.793121
+  mouse      GSM2230761     Seurat    Log-normalized     1  0.626997
+  mouse      GSM2230761    Pearson    Log-normalized     2  0.554760
+  mouse      GSM2230761     Seurat Pearson-residuals     3  0.494200
+  mouse      GSM2230761    Pearson Pearson-residuals     4  0.395819
+  mouse      GSM2230762     Seurat    Log-normalized     1  0.781031
+  mouse      GSM2230762     Seurat Pearson-residuals     2  0.770527
+  mouse      GSM2230762    Pearson Pearson-residuals     3  0.651657
+  mouse      GSM2230762    Pearson    Log-normalized     4  0.642897
+
+QC ROBUSTNESS
+
+species  strategy  mean_retention  std_retention  minimum_retention  maximum_retention  sample_count
+  human   minimal        100.0000       0.000000             100.00             100.00             4
+  human  moderate         99.6425       0.191551              99.48              99.92             4
+  human stringent         89.2925       4.346887              85.66              95.32             4
+  mouse   minimal        100.0000       0.000000             100.00             100.00             2
+  mouse  moderate         93.3450       5.550788              89.42              97.27             2
+  mouse stringent         68.4500      18.172644              55.60              81.30             2
+
+SCIENTIFIC LIMITATIONS
+- Only four human and two mouse samples are available.
+- Leave-one-sample-out results are descriptive sensitivity analyses, not independent validation.
+- The two mouse samples are insufficient for reliable population-level inference.
+- No universal preprocessing recommendation can be established from this dataset alone.

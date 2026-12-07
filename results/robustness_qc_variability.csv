@@ -1,0 +1,7 @@
+species,strategy,mean_retention,std_retention,minimum_retention,maximum_retention,sample_count
+human,minimal,100.0,0.0,100.0,100.0,4
+human,moderate,99.6425,0.19155068954892138,99.48,99.92,4
+human,stringent,89.29249999999999,4.346886817022041,85.66,95.32,4
+mouse,minimal,100.0,0.0,100.0,100.0,2
+mouse,moderate,93.345,5.550788232314394,89.42,97.27,2
+mouse,stringent,68.45,18.172644276494264,55.6,81.3,2

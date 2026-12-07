@@ -1,0 +1,55 @@
+DATASET DOCUMENTATION
+========================================
+
+Project:
+Benchmarking Single-Cell RNA-seq Preprocessing
+Strategies for Robust Cell-Type Identification Across Species
+
+Primary dataset:
+GSE84133
+
+Repository:
+NCBI Gene Expression Omnibus (GEO)
+
+Original study:
+A single-cell transcriptomic map of the human and mouse
+pancreas reveals inter- and intra-cell population structure.
+
+Technology:
+inDrop single-cell RNA sequencing
+
+HUMAN SAMPLES
+----------------------------------------
+GSM2230757
+GSM2230758
+GSM2230759
+GSM2230760
+
+Species: Homo sapiens
+Number of samples: 4
+Genes per sample: 20,125
+
+MOUSE SAMPLES
+----------------------------------------
+GSM2230761
+GSM2230762
+
+Species: Mus musculus
+Number of samples: 2
+Genes per sample: 14,878
+
+TOTAL
+----------------------------------------
+Total samples: 6
+Human samples: 4
+Mouse samples: 2
+
+IMPORTANT LIMITATION
+----------------------------------------
+The dataset contains only four human samples and two
+mouse samples. Species-level findings should therefore
+be interpreted descriptively rather than as definitive
+population-level conclusions.
+
+DATA SOURCE:
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84133

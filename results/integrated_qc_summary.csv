@@ -1,0 +1,7 @@
+species,strategy,mean,median,min,max
+human,minimal,100.0,100.0,100.0,100.0
+human,moderate,99.6425,99.58500000000001,99.48,99.92
+human,stringent,89.29249999999999,88.095,85.66,95.32
+mouse,minimal,100.0,100.0,100.0,100.0
+mouse,moderate,93.345,93.345,89.42,97.27
+mouse,stringent,68.45,68.45,55.6,81.3

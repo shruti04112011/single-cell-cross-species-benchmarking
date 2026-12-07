@@ -1,0 +1,3 @@
+species,B_cell,T_cell,acinar,activated_stellate,alpha,beta,delta,ductal,endothelial,epsilon,gamma,immune_other,macrophage,mast,quiescent_stellate,schwann,t_cell
+human,0,0,958,284,2326,2525,601,1077,252,18,255,0,55,25,173,13,7
+mouse,10,7,0,14,191,894,218,275,139,0,41,8,36,0,47,6,0

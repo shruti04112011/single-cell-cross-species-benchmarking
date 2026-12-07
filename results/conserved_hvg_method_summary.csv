@@ -1,0 +1,3 @@
+method,human_ortholog_pairs_selected,mouse_ortholog_pairs_selected,shared_ortholog_pairs,human_only_pairs,mouse_only_pairs
+Seurat,3522,2606,1257,2265,1349
+Pearson,3022,2447,1305,1717,1142

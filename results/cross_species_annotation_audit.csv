@@ -1,0 +1,11 @@
+exact_shared_cell_types,human_specific_cell_types,mouse_specific_cell_types
+activated_stellate,acinar,B_cell
+alpha,epsilon,T_cell
+beta,mast,immune_other
+delta,t_cell,
+ductal,,
+endothelial,,
+gamma,,
+macrophage,,
+quiescent_stellate,,
+schwann,,

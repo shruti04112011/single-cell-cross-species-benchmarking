@@ -1,0 +1,7 @@
+Sample,Species,Cells,Median total counts,Median genes detected,Median mitochondrial percentage,Mitochondrial genes identified
+GSM2230757,human,1937,5346.0,1881.0,0.0,0
+GSM2230758,human,1724,4889.5,1894.0,0.0,0
+GSM2230759,human,3605,4742.0,1727.0,0.0,0
+GSM2230760,human,1303,6017.0,2108.0,0.0,0
+GSM2230761,mouse,822,2936.5,1232.5,0.0,0
+GSM2230762,mouse,1064,5631.0,1803.5,0.0,0
